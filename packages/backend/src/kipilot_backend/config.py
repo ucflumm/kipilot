@@ -39,7 +39,7 @@ class Settings(BaseSettings):
 
     # Ollama settings (required when provider=ollama)
     ollama_base_url: str = "http://localhost:11434"
-    ollama_model: str = "llama3"
+    ollama_model: str = "qwen2.5-coder:14b"
 
 
 # Module-level singleton — import this in routes and providers

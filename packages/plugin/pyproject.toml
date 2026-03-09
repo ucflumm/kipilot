@@ -1,0 +1,18 @@
+[project]
+name = "kipilot-plugin"
+version = "0.1.0"
+description = "KiCad plugin for kipilot — supports KiCad 8 (ActionPlugin) and KiCad 9 (IPC)"
+requires-python = ">=3.11"
+dependencies = [
+    # KiCad 9 IPC mode only — not needed in KiCad 8 embedded Python
+    # KiCad manages the venv for IPC plugins, so these will be available.
+    "kicad-python>=0.2",   # kipy — KiCad 9 IPC bindings
+    "httpx>=0.27",         # HTTP client for IPC mode (venv-managed)
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/kipilot"]

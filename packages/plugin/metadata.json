@@ -1,0 +1,31 @@
+{
+  "$schema": "https://go.kicad.org/pcm/schemas/v1",
+  "name": "KiPilot",
+  "description": "AI-powered schematic planning assistant",
+  "description_full": "Send a natural-language prompt and get back a structured schematic plan with components, nets, and warnings. Supports OpenAI and Ollama backends.",
+  "identifier": "com.kipilot.plugin",
+  "type": "plugin",
+  "author": {
+    "name": "kipilot contributors",
+    "contact": {}
+  },
+  "maintainer": {
+    "name": "kipilot contributors",
+    "contact": {}
+  },
+  "license": "MIT",
+  "resources": {
+    "homepage": "https://github.com/example/kipilot"
+  },
+  "versions": [
+    {
+      "version": "0.1.0",
+      "status": "development",
+      "kicad_version": "8.0",
+      "download_sha256": "",
+      "download_url": "",
+      "download_size": 0,
+      "install_size": 0
+    }
+  ]
+}

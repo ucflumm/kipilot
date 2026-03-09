@@ -1,0 +1,42 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# --- uv / virtualenvs ---
+.venv/
+.uv/
+
+# --- env files ---
+.env
+.env.*
+!.env.example
+
+# --- editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- test / coverage ---
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# --- KiCad ---
+*.kicad_pcb-bak
+*.kicad_sch-bak
+fp-info-cache

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://go.kicad.org/api/schemas/v1",
+  "identifier": "com.kipilot.plugin",
+  "name": "KiPilot",
+  "description": "AI-powered schematic planning assistant",
+  "description_full": "Send a natural-language prompt and get back a structured schematic plan with components, nets, and warnings.",
+  "author": {
+    "name": "kipilot contributors"
+  },
+  "license": "MIT",
+  "runtime": {
+    "type": "python",
+    "min_version": "3.9"
+  },
+  "actions": [
+    {
+      "identifier": "run_kipilot",
+      "name": "KiPilot",
+      "description": "Generate a schematic plan with AI",
+      "entrypoint": "run_kipilot.py",
+      "show-button": true,
+      "scopes": ["pcb"],
+      "icons-light": ["kipilot/icon.png"],
+      "icons-dark": ["kipilot/icon.png"]
+    }
+  ]
+}
